@@ -1,0 +1,7 @@
+export enum UserRole {
+  ADMIN = 'ADMIN',
+  MERCHANDISER = 'MERCHANDISER',
+  QA = 'QA',
+  FACTORY_REP = 'FACTORY_REP',
+  CLIENT = 'CLIENT',
+}

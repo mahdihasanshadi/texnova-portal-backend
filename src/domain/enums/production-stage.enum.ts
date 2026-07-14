@@ -1,0 +1,27 @@
+export enum ProductionStage {
+  ORDER_CONFIRMATION = 'ORDER_CONFIRMATION',
+  FABRIC_BOOKING = 'FABRIC_BOOKING',
+  FABRIC_RECEIVED = 'FABRIC_RECEIVED',
+  LAB_DIP_APPROVAL = 'LAB_DIP_APPROVAL',
+  PP_SAMPLE_APPROVAL = 'PP_SAMPLE_APPROVAL',
+  CUTTING = 'CUTTING',
+  SEWING = 'SEWING',
+  WASHING = 'WASHING',
+  FINISHING = 'FINISHING',
+  PACKING = 'PACKING',
+  SHIPMENT = 'SHIPMENT',
+}
+
+export const PRODUCTION_STAGE_ORDER: ProductionStage[] = [
+  ProductionStage.ORDER_CONFIRMATION,
+  ProductionStage.FABRIC_BOOKING,
+  ProductionStage.FABRIC_RECEIVED,
+  ProductionStage.LAB_DIP_APPROVAL,
+  ProductionStage.PP_SAMPLE_APPROVAL,
+  ProductionStage.CUTTING,
+  ProductionStage.SEWING,
+  ProductionStage.WASHING,
+  ProductionStage.FINISHING,
+  ProductionStage.PACKING,
+  ProductionStage.SHIPMENT,
+];
